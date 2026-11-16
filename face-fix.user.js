@@ -384,7 +384,7 @@
         }
 
         function addTimeDisplay(counter) {
-            const times = {A: 60, MS: 214, V: 285, NPL: 158};
+            const times = {A: 29, MS: 682, V: 227, NPL: 41};
 
             function formatTime(sec) {
                 const h = Math.floor(sec/3600);
