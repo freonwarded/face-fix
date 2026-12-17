@@ -1,7 +1,7 @@
 // ==UserScript==
 // @name         FACE FIX
 // @namespace    http://tampermonkey.net/
-// @version      4.1.14
+// @version      4.1.15
 // @description  Улучшение интерфейса для работы с FACE
 // @author       TOSHA tg: tosha_blyat
 // @match        https://dte-bo.pmruservice.com/*
@@ -384,7 +384,7 @@
         }
 
         function addTimeDisplay(counter) {
-            const times = {A: 29, MS: 682, V: 227, NPL: 41};
+            const times = {A: 29, MS: 264, V: 227, NPL: 41};
 
             function formatTime(sec) {
                 const h = Math.floor(sec/3600);
